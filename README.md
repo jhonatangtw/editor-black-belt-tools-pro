@@ -2,19 +2,16 @@
 
 Extensão CEP para **Adobe Premiere Pro** e **After Effects** — a suíte de ferramentas do Editor Black Belt.
 
-## ⬇️ Download único (recomendado — funciona offline)
-**[Baixar o Instalador (Mac + Windows)](https://github.com/jhonatangtw/editor-black-belt-tools-pro/releases/latest/download/EditorBlackBeltToolsPRO-Instalador.zip)**
+## ⬇️ Baixar e instalar
 
-1. Extraia **todo** o ZIP numa pasta.
-2. **Mac:** botão direito em `INSTALAR-MAC.command` → **Abrir** (só na 1ª vez).
-   **Windows:** duplo clique em `INSTALAR-WINDOWS.bat` (se avisar: *Mais informações → Executar assim mesmo*).
-3. Reinicie o Premiere/After → **Janela → Extensões → Editor Black Belt Tools PRO**.
-4. Cole sua **chave de licença** na tela de ativação.
+| Sistema | Instalador |
+|---|---|
+| **macOS** | [**Baixar .dmg**](https://github.com/jhonatangtw/editor-black-belt-tools-pro/releases/latest/download/EditorBlackBeltToolsPRO.dmg) → abra e dê 2 cliques no `.pkg` (1ª vez: botão direito → **Abrir**) |
+| **Windows** | [**Baixar .exe**](https://github.com/jhonatangtw/editor-black-belt-tools-pro/releases/latest/download/EditorBlackBeltToolsPRO-Setup.exe) → execute (se avisar: **Mais informações → Executar assim mesmo**) |
 
-Não precisa de internet pra instalar. As atualizações chegam sozinhas dentro do painel.
+O instalador coloca o plugin no lugar, copia os **títulos** para *Documentos/Editor Black Belt/Titulos* e instala as **fontes** — tudo automático, sem senha de administrador. Depois, reinicie o Premiere/After e abra **Janela → Extensões → Editor Black Belt Tools PRO** e cole sua **chave de licença**.
 
-## Ativação
-O app pede uma **chave de licença** (fornecida pelo Editor Black Belt). Cole uma vez.
+> Alternativa (instalador em script): veja o `EditorBlackBeltToolsPRO-Instalador.zip` em [Releases](https://github.com/jhonatangtw/editor-black-belt-tools-pro/releases/latest).
 
----
-<sub>Instaladores online alternativos e o pacote de atualização ficam em [Releases](https://github.com/jhonatangtw/editor-black-belt-tools-pro/releases/latest) → Assets.</sub>
+## ⚠️ Títulos
+Os títulos animados exigem o **After Effects 2026** instalado (trial serve) — é uma exigência da Adobe embutida nos próprios títulos. Instale pelo Creative Cloud. As demais ferramentas funcionam sem isso.
