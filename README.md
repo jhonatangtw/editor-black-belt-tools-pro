@@ -2,16 +2,19 @@
 
 Extensão CEP para **Adobe Premiere Pro** e **After Effects** — a suíte de ferramentas do Editor Black Belt.
 
-## ⬇️ Baixar (instaladores)
-> Os arquivos ficam em **Releases** (não nesta lista de código). Links diretos da última versão:
+## ⬇️ Download único (recomendado — funciona offline)
+**[Baixar o Instalador (Mac + Windows)](https://github.com/jhonatangtw/editor-black-belt-tools-pro/releases/latest/download/EditorBlackBeltToolsPRO-Instalador.zip)**
 
-- **Mac:** [install-mac.command](https://github.com/jhonatangtw/editor-black-belt-tools-pro/releases/latest/download/install-mac.command) → clique com o **botão direito → Abrir** na 1ª vez.
-- **Windows:** [install-win.bat](https://github.com/jhonatangtw/editor-black-belt-tools-pro/releases/latest/download/install-win.bat) → duplo clique.
+1. Extraia **todo** o ZIP numa pasta.
+2. **Mac:** botão direito em `INSTALAR-MAC.command` → **Abrir** (só na 1ª vez).
+   **Windows:** duplo clique em `INSTALAR-WINDOWS.bat` (se avisar: *Mais informações → Executar assim mesmo*).
+3. Reinicie o Premiere/After → **Janela → Extensões → Editor Black Belt Tools PRO**.
+4. Cole sua **chave de licença** na tela de ativação.
 
-Ou abra a página de [**Releases → última versão → Assets**](https://github.com/jhonatangtw/editor-black-belt-tools-pro/releases/latest).
-
-## Como funciona
-O instalador liga o modo de extensões, baixa a última versão e instala. Depois disso, o **próprio painel avisa e instala** as novas versões automaticamente. Abra em **Janela → Extensões → Editor Black Belt Tools PRO**.
+Não precisa de internet pra instalar. As atualizações chegam sozinhas dentro do painel.
 
 ## Ativação
-O app pede uma **chave de licença** (fornecida pelo Editor Black Belt). Cole na tela de ativação uma vez.
+O app pede uma **chave de licença** (fornecida pelo Editor Black Belt). Cole uma vez.
+
+---
+<sub>Instaladores online alternativos e o pacote de atualização ficam em [Releases](https://github.com/jhonatangtw/editor-black-belt-tools-pro/releases/latest) → Assets.</sub>
